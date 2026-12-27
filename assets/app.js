@@ -46,7 +46,7 @@
     if (url) { pay.href = url; pay.rel = "noopener"; pay.removeAttribute("data-fallback"); note.classList.remove("show"); }
     else { pay.href = "#planos"; pay.removeAttribute("rel"); pay.setAttribute("data-fallback", ""); }
     const name = platform(url);
-    if (via) { via.hidden = !name; via.textContent = !name ? "" : name === "Nexo" ? "Você conclui a assinatura no site do Nexo, com pagamento seguro pela Stripe." : name === "WhatsApp" ? "Você conclui a assinatura com o suporte, pelo WhatsApp." : "Você conclui a assinatura na página de pagamento da " + name + "."; }
+    if (via) { via.hidden = !name; via.textContent = !name ? "" : name === "Nexo" ? "Você conclui a assinatura no site do Nexo, com pagamento seguro pela Stripe." : name === "WhatsApp" ? "Você conclui a assinatura com o suporte, pelo WhatsApp." : name === "Stripe" ? "Você conclui o pagamento em uma página segura da Stripe." : "Você conclui a assinatura na página de pagamento da " + name + "."; }
   }
   pay.addEventListener("click", e => {
     if (!pay.hasAttribute("data-fallback")) return;   // link configurado: segue para o checkout
