@@ -26,14 +26,14 @@
   let CFG = {};
   try { CFG = JSON.parse($("#nexo-config").textContent); } catch(e) { CFG = {}; }
   const PAYMENT_LINKS = (CFG && CFG.pagamento) || {};
-  const ALLOWED_HOSTS = ["pay.hotmart.com", "buy.stripe.com"];
+  const ALLOWED_HOSTS = ["pay.hotmart.com", "buy.stripe.com", "wa.me"];
   const validLink = u => {
     if (typeof u !== "string" || !u.trim()) return false;
     try { const x = new URL(u.trim()); return x.protocol === "https:" && ALLOWED_HOSTS.includes(x.hostname); }
     catch(e) { return false; }
   };
   const linkFor = p => validLink(PAYMENT_LINKS[p]) ? PAYMENT_LINKS[p].trim() : "";
-  const platform = u => /hotmart\.com/i.test(u) ? "Hotmart" : /stripe\.com/i.test(u) ? "Stripe" : "";
+  const platform = u => /hotmart\.com/i.test(u) ? "Hotmart" : /stripe\.com/i.test(u) ? "Stripe" : /wa\.me/i.test(u) ? "WhatsApp" : "";
   const periods = $$("[data-period]").map(b => b.dataset.period);
   const available = periods.filter(p => linkFor(p));
   const single = available.length === 1;
@@ -46,7 +46,7 @@
     if (url) { pay.href = url; pay.rel = "noopener"; pay.removeAttribute("data-fallback"); note.classList.remove("show"); }
     else { pay.href = "#planos"; pay.removeAttribute("rel"); pay.setAttribute("data-fallback", ""); }
     const name = platform(url);
-    if (via) { via.hidden = !name; via.textContent = name ? "Você conclui a assinatura na página de pagamento da " + name + "." : ""; }
+    if (via) { via.hidden = !name; via.textContent = !name ? "" : name === "WhatsApp" ? "Você conclui a assinatura com o suporte, pelo WhatsApp." : "Você conclui a assinatura na página de pagamento da " + name + "."; }
   }
   pay.addEventListener("click", e => {
     if (!pay.hasAttribute("data-fallback")) return;   // link configurado: segue para o checkout
@@ -377,7 +377,8 @@
   /* ===== Planos: seletor com fundo deslizante ===== */
   const plans = {
     mensal:{val:"39,90", per:"/mês", was:"Cobrança recorrente todo mês", period:"1 mês", total:"R$ 39,90 por mês"},
-    semestral:{val:"179,00", per:"/6 meses", was:"Equivale a cerca de R$ 29,83 por mês", period:"6 meses", total:"R$ 179,00 a cada 6 meses"}
+    semestral:{val:"178,38", per:"/6 meses", was:"Equivale a R$ 29,73 por mês", period:"6 meses", total:"R$ 178,38 a cada 6 meses"},
+    avulso:{val:"39,90", per:"à vista", was:"Pagamento único, sem renovação automática", period:"Cobrança única", total:"R$ 39,90 uma única vez"}
   };
   const sw = $$("[data-period]"), thumb = $(".switch .thumb"), block = $("#p-block");
   function placeThumb(instant){

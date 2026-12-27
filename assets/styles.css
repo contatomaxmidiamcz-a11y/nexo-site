@@ -404,10 +404,10 @@ h2{font-size:clamp(38px,5.4vw,72px);line-height:1;letter-spacing:-.045em}
 .switch button{position:relative;z-index:1;appearance:none;border:0;background:transparent;border-radius:999px;padding:0 18px;font:500 14.5px var(--font);cursor:pointer;color:var(--on-dark-muted);min-height:40px;transition:color .2s ease}
 .switch button[aria-pressed="true"]{color:var(--ink)}
 .no-js .switch button[aria-pressed="true"]{background:var(--on-dark)}
-.price{display:flex;align-items:baseline;gap:10px;margin-top:40px;font-variant-numeric:tabular-nums;color:var(--on-dark)}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin-top:40px;font-variant-numeric:tabular-nums;color:var(--on-dark)}
 .price .cur{font-size:26px;font-weight:500;letter-spacing:-.02em}
-.price .val{font-size:clamp(76px,9vw,128px);font-weight:600;letter-spacing:-.06em;line-height:.86}
-.price .per{font-size:18px;color:var(--on-dark-muted)}
+.price .val{font-size:clamp(56px,7.2vw,96px);font-weight:600;letter-spacing:-.06em;line-height:.86}
+.price .per{font-size:18px;color:var(--on-dark-muted);white-space:nowrap}
 .was{font-size:15px;color:var(--on-dark-muted);margin-top:14px;min-height:1.6em;font-variant-numeric:tabular-nums}
 .bill{margin:24px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:grid;grid-template-columns:auto 1fr;gap:10px 22px;font-size:15.5px}
 .bill dt{color:var(--on-dark-muted)}

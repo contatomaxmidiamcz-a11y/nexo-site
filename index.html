@@ -326,7 +326,7 @@
       <div class="plans-copy">
         <p class="kicker"><span class="idx">03</span>Planos</p>
         <h2 id="t-planos">Um plano com tudo incluído</h2>
-        <p class="sec-lead"><span data-only="multi">Escolha pagar por mês ou a cada 6 meses. Os recursos são os mesmos.</span><span data-only="single" hidden>Assinatura mensal com todos os recursos incluídos.</span></p>
+        <p class="sec-lead"><span data-only="multi">Escolha pagar por mês, a cada 6 meses ou uma única vez. Os recursos são os mesmos.</span><span data-only="single" hidden>Assinatura mensal com todos os recursos incluídos.</span></p>
         <h3>O que está incluído</h3>
         <ul class="incl">
             <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#47D77B"/><path d="m6 10.3 2.6 2.6L14.2 7" fill="none" stroke="#0A0A0A" stroke-width="2"/></svg>Registro de gastos e receitas por mensagem ou áudio</li>
@@ -343,6 +343,7 @@
             <span class="thumb" aria-hidden="true"></span>
             <button type="button" data-period="mensal" aria-pressed="true">Mensal</button>
             <button type="button" data-period="semestral" aria-pressed="false">Semestral</button>
+            <button type="button" data-period="avulso" aria-pressed="false">Avulso</button>
           </div>
         </div>
         <div id="p-block" aria-live="polite">
@@ -385,8 +386,8 @@
           <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês, com cobrança recorrente mensal.</p></div>
         </details>
         <details data-only="multi">
-          <summary>Quanto custa e qual a diferença entre mensal e semestral?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês ou <span class="num">R$ 179,00</span> a cada 6 meses. Os recursos são os mesmos nos dois períodos; no semestral, o valor equivale a cerca de <span class="num">R$ 29,83</span> por mês.</p></div>
+          <summary>Quanto custa e qual a diferença entre os planos?<span class="pm" aria-hidden="true"></span></summary>
+          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês, <span class="num">R$ 178,38</span> a cada 6 meses (equivale a <span class="num">R$ 29,73</span> por mês) ou <span class="num">R$ 39,90</span> em pagamento único, sem renovação automática. Os recursos são os mesmos nos três planos.</p></div>
         </details>
         <details>
           <summary>Como falo com o suporte?<span class="pm" aria-hidden="true"></span></summary>
@@ -419,16 +420,17 @@
      Para trocar o checkout, edite só os endereços abaixo (entre aspas). Não é preciso mexer no código.
      - O botão do plano abre o link do período selecionado.
      - Período vazio ("") fica oculto. Com um só período, o seletor Mensal/Semestral some.
-     - Por segurança, só são aceitos links https de pay.hotmart.com e buy.stripe.com
+     - Por segurança, só são aceitos links https de pay.hotmart.com, buy.stripe.com e wa.me
        (lista ALLOWED_HOSTS em assets/app.js).
-     Links da Stripe (modo de teste) para a migração:
-       mensal:    https://buy.stripe.com/test_7sY7sE2jkg1Zef462a6sw01   (R$ 39,90 por mês)
-       semestral: https://buy.stripe.com/test_28E28k3nodTR2wmfCK6sw02   (R$ 179,00 a cada 6 meses) -->
+     - Semestral e avulso levam ao WhatsApp do suporte até o checkout da Stripe ficar pronto.
+     Preços (Stripe, produto NEXO): mensal R$ 39,90/mês · semestral R$ 178,38 a cada 6 meses
+     (R$ 29,73/mês) · avulso R$ 39,90 pagamento único. -->
 <script type="application/json" id="nexo-config">
 {
   "pagamento": {
     "mensal": "https://pay.hotmart.com/K106301599Q?bid=1795374257419",
-    "semestral": ""
+    "semestral": "https://wa.me/5582999538090?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Nexo%20no%20plano%20semestral%20%28R%24%20178%2C38%20a%20cada%206%20meses%29.",
+    "avulso": "https://wa.me/5582999538090?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Nexo%20no%20plano%20avulso%20%28R%24%2039%2C90%2C%20pagamento%20%C3%BAnico%29."
   }
 }
 </script>

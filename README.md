@@ -39,13 +39,15 @@ No fim do `index.html`, no bloco `nexo-config`, troque só os endereços entre a
 {
   "pagamento": {
     "mensal": "https://pay.hotmart.com/...",
-    "semestral": ""
+    "semestral": "https://wa.me/...",
+    "avulso": "https://wa.me/..."
   }
 }
 ```
 
-- Período vazio (`""`) fica oculto. Com os dois preenchidos, aparece o seletor Mensal/Semestral.
-- Só são aceitos links `https` de `pay.hotmart.com` e `buy.stripe.com` (lista `ALLOWED_HOSTS` em `assets/app.js`).
+- Período vazio (`""`) fica oculto. Com mais de um preenchido, aparece o seletor Mensal/Semestral/Avulso.
+- Só são aceitos links `https` de `pay.hotmart.com`, `buy.stripe.com` e `wa.me` (lista `ALLOWED_HOSTS` em `assets/app.js`).
+- Hoje: mensal pela Hotmart; semestral e avulso abrem o WhatsApp do suporte com a mensagem pronta, até o checkout da Stripe ficar pronto.
 - Ao mudar o preço, atualize também os textos de preço no `index.html` (seção Planos, dúvidas, `meta description`,
   tags `og:` e o bloco `application/ld+json`) e os valores em `plans` no `assets/app.js`.
 
