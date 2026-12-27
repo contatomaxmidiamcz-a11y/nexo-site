@@ -387,7 +387,7 @@
         </details>
         <details data-only="multi">
           <summary>Quanto custa e qual a diferença entre os planos?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês, <span class="num">R$ 178,38</span> a cada 6 meses (equivale a <span class="num">R$ 29,73</span> por mês) ou <span class="num">R$ 39,90</span> em pagamento único, sem renovação automática. Os recursos são os mesmos nos três planos.</p></div>
+          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês, <span class="num">R$ 178,38</span> a cada 6 meses (equivale a <span class="num">R$ 29,73</span> por mês) ou <span class="num">R$ 39,90</span> em pagamento único, com 30 dias de acesso e sem renovação automática. Os recursos são os mesmos nos três planos.</p></div>
         </details>
         <details>
           <summary>Como falo com o suporte?<span class="pm" aria-hidden="true"></span></summary>
@@ -420,17 +420,17 @@
      Para trocar o checkout, edite só os endereços abaixo (entre aspas). Não é preciso mexer no código.
      - O botão do plano abre o link do período selecionado.
      - Período vazio ("") fica oculto. Com um só período, o seletor Mensal/Semestral some.
-     - Por segurança, só são aceitos links https de pay.hotmart.com, buy.stripe.com e wa.me
+     - Por segurança, só são aceitos links https de maisnexo.com, pay.hotmart.com, buy.stripe.com e wa.me
        (lista ALLOWED_HOSTS em assets/app.js).
-     - Semestral e avulso levam ao WhatsApp do suporte até o checkout da Stripe ficar pronto.
+     - Hoje os três planos abrem https://maisnexo.com/assinar (app do Nexo, pagamento pela Stripe, conta real).
      Preços (Stripe, produto NEXO): mensal R$ 39,90/mês · semestral R$ 178,38 a cada 6 meses
-     (R$ 29,73/mês) · avulso R$ 39,90 pagamento único. -->
+     (R$ 29,73/mês) · avulso R$ 39,90 pagamento único, 30 dias de acesso. -->
 <script type="application/json" id="nexo-config">
 {
   "pagamento": {
-    "mensal": "https://pay.hotmart.com/K106301599Q?bid=1795374257419",
-    "semestral": "https://wa.me/5582999538090?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Nexo%20no%20plano%20semestral%20%28R%24%20178%2C38%20a%20cada%206%20meses%29.",
-    "avulso": "https://wa.me/5582999538090?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Nexo%20no%20plano%20avulso%20%28R%24%2039%2C90%2C%20pagamento%20%C3%BAnico%29."
+    "mensal": "https://maisnexo.com/assinar",
+    "semestral": "https://maisnexo.com/assinar",
+    "avulso": "https://maisnexo.com/assinar"
   }
 }
 </script>
