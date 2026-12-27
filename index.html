@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nexo Assist — Organize gastos e compromissos pelo WhatsApp</title>
-<meta name="description" content="Mande uma mensagem ou áudio para o Nexo no WhatsApp: ele registra gastos, organiza compromissos e envia relatórios. Plano completo por R$ 39,90 (30 dias) ou R$ 178,38 a cada 6 meses.">
+<meta name="description" content="Mande uma mensagem ou áudio para o Nexo no WhatsApp: ele registra gastos, organiza compromissos e envia relatórios. Plano completo por R$ 39,90/mês ou R$ 178,38 a cada 6 meses.">
 <link rel="canonical" href="https://nexoassist.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0E0F0E">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="Nexo Assist">
 <meta property="og:url" content="https://nexoassist.com/">
 <meta property="og:title" content="Nexo — Organize gastos e compromissos mandando uma mensagem">
-<meta property="og:description" content="Seu assistente pessoal no WhatsApp: registra gastos, agenda lembretes e envia relatórios. Plano completo por R$ 39,90 (30 dias) ou R$ 178,38 a cada 6 meses.">
+<meta property="og:description" content="Seu assistente pessoal no WhatsApp: registra gastos, agenda lembretes e envia relatórios. Plano completo por R$ 39,90/mês ou R$ 178,38 a cada 6 meses.">
 <meta property="og:image" content="https://nexoassist.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -72,10 +72,10 @@
   ]
 }
 </script>
-<script src="assets/boot.js?v=20261227c"></script>
+<script src="assets/boot.js?v=20261227d"></script>
 <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=20261227c">
+<link rel="stylesheet" href="assets/styles.css?v=20261227d">
 </head>
 <body>
 <header class="top" id="top">
@@ -103,7 +103,7 @@
           <a class="btn" data-cta href="#planos">Assinar o Nexo</a>
           <a class="link" href="#como-funciona">Ver como funciona</a>
         </div>
-        <p class="micro">Plano completo por <span class="num">R$ 39,90</span> (30 dias) ou <span class="num">R$ 178,38</span> a cada 6 meses. Funciona no WhatsApp que você já usa.</p>
+        <p class="micro">Plano completo por <span class="num">R$ 39,90</span>/mês ou <span class="num">R$ 178,38</span> a cada 6 meses. Funciona no WhatsApp que você já usa.</p>
       </div>
 
       <div class="hero-stage has-trace armed" id="hero-demo" role="group" aria-label="Exemplo de uso do Nexo">
@@ -326,7 +326,7 @@
       <div class="plans-copy">
         <p class="kicker"><span class="idx">03</span>Planos</p>
         <h2 id="t-planos">Um plano com tudo incluído</h2>
-        <p class="sec-lead"><span data-only="multi">Escolha pagar a cada 6 meses ou uma única vez, por 30 dias. Os recursos são os mesmos.</span><span data-only="single" hidden>Plano completo com todos os recursos incluídos.</span></p>
+        <p class="sec-lead"><span data-only="multi">Escolha pagar por mês ou a cada 6 meses. Os recursos são os mesmos.</span><span data-only="single" hidden>Plano completo com todos os recursos incluídos.</span></p>
         <h3>O que está incluído</h3>
         <ul class="incl">
             <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#47D77B"/><path d="m6 10.3 2.6 2.6L14.2 7" fill="none" stroke="#0A0A0A" stroke-width="2"/></svg>Registro de gastos e receitas por mensagem ou áudio</li>
@@ -341,16 +341,16 @@
           <h3>Plano completo</h3>
           <div class="switch" role="group" aria-label="Período de cobrança">
             <span class="thumb" aria-hidden="true"></span>
-            <button type="button" data-period="semestral" aria-pressed="true">Semestral</button>
-            <button type="button" data-period="avulso" aria-pressed="false">Avulso</button>
+            <button type="button" data-period="mensal" aria-pressed="true">Mensal</button>
+            <button type="button" data-period="semestral" aria-pressed="false">Semestral</button>
           </div>
         </div>
         <div id="p-block" aria-live="polite">
-            <p class="price"><span class="cur">R$</span><span class="val" id="p-val">178,38</span><span class="per" id="p-per">/6 meses</span></p>
-            <p class="was" id="p-was">Equivale a R$ 29,73 por mês</p>
+            <p class="price"><span class="cur">R$</span><span class="val" id="p-val">39,90</span><span class="per" id="p-per">/mês</span></p>
+            <p class="was" id="p-was">Cobrança recorrente todo mês</p>
             <dl class="bill">
-              <dt>Período</dt><dd id="p-period">6 meses</dd>
-              <dt>Total cobrado</dt><dd id="p-total">R$ 178,38 a cada 6 meses</dd>
+              <dt>Período</dt><dd id="p-period">1 mês</dd>
+              <dt>Total cobrado</dt><dd id="p-total">R$ 39,90 por mês</dd>
             </dl>
           </div>
         <a class="btn" data-checkout href="#planos">Assinar o Nexo</a>
@@ -382,11 +382,11 @@
         </details>
         <details data-only="single" hidden>
           <summary>Quanto custa?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> em pagamento único, com 30 dias de acesso e sem renovação automática.</p></div>
+          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês, com cobrança recorrente mensal.</p></div>
         </details>
         <details data-only="multi">
           <summary>Quanto custa e qual a diferença entre os planos?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="a"><p>O plano completo custa <span class="num">R$ 178,38</span> a cada 6 meses (equivale a <span class="num">R$ 29,73</span> por mês) ou <span class="num">R$ 39,90</span> em pagamento único, com 30 dias de acesso e sem renovação automática. Os recursos são os mesmos nos dois planos.</p></div>
+          <div class="a"><p>O plano completo custa <span class="num">R$ 39,90</span> por mês ou <span class="num">R$ 178,38</span> a cada 6 meses (equivale a <span class="num">R$ 29,73</span> por mês, uma economia de 25%). Os recursos são os mesmos nos dois planos.</p></div>
         </details>
         <details>
           <summary>Como falo com o suporte?<span class="pm" aria-hidden="true"></span></summary>
@@ -418,24 +418,24 @@
 <!-- ===== Configuração: links de pagamento =====
      Para trocar o checkout, edite só os endereços abaixo (entre aspas). Não é preciso mexer no código.
      - O botão do plano abre o link do período selecionado.
-     - Período vazio ("") fica oculto. Com um só período, o seletor Semestral/Avulso some.
+     - Período vazio ("") fica oculto. Com um só período, o seletor Mensal/Semestral some.
      - Por segurança, só são aceitos links https de maisnexo.com, pay.hotmart.com, buy.stripe.com e wa.me
        (lista ALLOWED_HOSTS em assets/app.js).
      - Hoje cada plano abre a página de pagamento da Stripe (Payment Link, conta real, visual do Nexo):
-       semestral → plink_1UrOKRRotq7d4HXOqLnMj6Cm · avulso → plink_1UrOPIRotq7d4HXOiKO9rU9y.
+       mensal → plink_1UrOkQRotq7d4HXObVfWmHWb · semestral → plink_1UrOKRRotq7d4HXOqLnMj6Cm.
        O checkout pede nome, e-mail, telefone e "Como conheceu o Nexo?" (Instagram, Facebook, WhatsApp, Google, Indicação de amigo, Outro).
        O app em https://maisnexo.com/assinar continua funcionando como antes.
-     Preços (Stripe, produto NEXO): semestral R$ 178,38 a cada 6 meses (R$ 29,73/mês)
-     · avulso R$ 39,90 pagamento único, 30 dias de acesso. (O mensal recorrente saiu do site.) -->
+     Preços (Stripe, produto NEXO): mensal R$ 39,90/mês · semestral R$ 178,38 a cada 6 meses (R$ 29,73/mês).
+     (O avulso de 30 dias saiu do site em 27/12.) -->
 <script type="application/json" id="nexo-config">
 {
   "pagamento": {
-    "semestral": "https://buy.stripe.com/7sY5kF4Z54TW2ax2D3gw001",
-    "avulso": "https://buy.stripe.com/8x2eVf77ddqsaH3cdDgw002"
+    "mensal": "https://buy.stripe.com/14AeVf77d86816t4Lbgw003",
+    "semestral": "https://buy.stripe.com/7sY5kF4Z54TW2ax2D3gw001"
   }
 }
 </script>
 <script src="assets/vendor/lenis.min.js"></script>
-<script src="assets/app.js?v=20261227c"></script>
+<script src="assets/app.js?v=20261227d"></script>
 </body>
 </html>

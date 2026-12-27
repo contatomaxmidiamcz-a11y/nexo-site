@@ -38,16 +38,16 @@ No fim do `index.html`, no bloco `nexo-config`, troque só os endereços entre a
 ```json
 {
   "pagamento": {
-    "semestral": "https://buy.stripe.com/7sY5kF4Z54TW2ax2D3gw001",
-    "avulso": "https://buy.stripe.com/8x2eVf77ddqsaH3cdDgw002"
+    "mensal": "https://buy.stripe.com/14AeVf77d86816t4Lbgw003",
+    "semestral": "https://buy.stripe.com/7sY5kF4Z54TW2ax2D3gw001"
   }
 }
 ```
 
-- Período vazio (`""`) fica oculto. Com mais de um preenchido, aparece o seletor Semestral/Avulso.
+- Período vazio (`""`) fica oculto. Com mais de um preenchido, aparece o seletor Mensal/Semestral.
 - Só são aceitos links `https` de `maisnexo.com`, `pay.hotmart.com`, `buy.stripe.com` e `wa.me` (lista `ALLOWED_HOSTS` em `assets/app.js`).
-- Hoje (sem o mensal recorrente): semestral e avulso abrem uma página de pagamento da Stripe (Payment Link, conta real), com a identidade do Nexo (logo, fundo escuro, botão verde, fonte Inter, formato pílula).
-  - Semestral: `plink_1UrOKRRotq7d4HXOqLnMj6Cm` (R$ 178,38 a cada 6 meses). Avulso: `plink_1UrOPIRotq7d4HXOiKO9rU9y` (R$ 39,90, 30 dias, aceita Pix).
+- Hoje: mensal e semestral abrem uma página de pagamento da Stripe (Payment Link, conta real), com a identidade do Nexo (logo, fundo escuro, botão verde, fonte Inter, formato pílula).
+  - Mensal: `plink_1UrOkQRotq7d4HXObVfWmHWb` (R$ 39,90/mês). Semestral: `plink_1UrOKRRotq7d4HXOqLnMj6Cm` (R$ 178,38 a cada 6 meses). O avulso de 30 dias saiu em 27/12.
   - O checkout pede nome, e-mail, telefone e o campo "Como conheceu o Nexo?" (Instagram, Facebook, WhatsApp, Google, Indicação de amigo, Outro). As respostas aparecem em cada pagamento no Dashboard da Stripe.
   - O app em `https://maisnexo.com/assinar` continua como estava, para quem assina por lá.
 - Ao mudar o preço, atualize também os textos de preço no `index.html` (seção Planos, dúvidas, `meta description`,
