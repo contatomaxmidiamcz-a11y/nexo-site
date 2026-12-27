@@ -376,7 +376,6 @@
 
   /* ===== Planos: seletor com fundo deslizante ===== */
   const plans = {
-    mensal:{val:"39,90", per:"/mês", was:"Cobrança recorrente todo mês", period:"1 mês", total:"R$ 39,90 por mês"},
     semestral:{val:"178,38", per:"/6 meses", was:"Equivale a R$ 29,73 por mês", period:"6 meses", total:"R$ 178,38 a cada 6 meses"},
     avulso:{val:"39,90", per:"à vista", was:"Pagamento único, sem renovação automática", period:"30 dias de acesso", total:"R$ 39,90 uma única vez"}
   };
@@ -398,7 +397,7 @@
     setCheckout(b.dataset.period);
     if (!reduced() && block.animate) block.animate([{opacity:.25, transform:"translateY(4px)"},{opacity:1, transform:"none"}], {duration:240, easing:EASE});
   }));
-  // Começa no primeiro período com checkout (Mensal, se houver)
+  // Começa no primeiro período com checkout (Semestral)
   const first = sw.find(b => !b.hidden) || sw[0];
   if (first.getAttribute("aria-pressed") !== "true") first.click(); else setCheckout(first.dataset.period);
   placeThumb(true);

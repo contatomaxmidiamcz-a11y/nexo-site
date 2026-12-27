@@ -38,16 +38,15 @@ No fim do `index.html`, no bloco `nexo-config`, troque só os endereços entre a
 ```json
 {
   "pagamento": {
-    "mensal": "https://maisnexo.com/assinar",
     "semestral": "https://maisnexo.com/assinar",
     "avulso": "https://maisnexo.com/assinar"
   }
 }
 ```
 
-- Período vazio (`""`) fica oculto. Com mais de um preenchido, aparece o seletor Mensal/Semestral/Avulso.
+- Período vazio (`""`) fica oculto. Com mais de um preenchido, aparece o seletor Semestral/Avulso.
 - Só são aceitos links `https` de `maisnexo.com`, `pay.hotmart.com`, `buy.stripe.com` e `wa.me` (lista `ALLOWED_HOSTS` em `assets/app.js`).
-- Hoje: os três planos abrem `https://maisnexo.com/assinar`, a página de assinatura do app do Nexo (Replit), com pagamento pela Stripe na conta real.
+- Hoje (sem o mensal recorrente): semestral e avulso abrem `https://maisnexo.com/assinar`, a página de assinatura do app do Nexo (Replit), com pagamento pela Stripe na conta real.
 - Ao mudar o preço, atualize também os textos de preço no `index.html` (seção Planos, dúvidas, `meta description`,
   tags `og:` e o bloco `application/ld+json`) e os valores em `plans` no `assets/app.js`.
 
